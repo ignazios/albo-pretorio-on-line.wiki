@@ -19,3 +19,5 @@ Questo shortcode permette di raggruppare un gruppo di atti eterogeno in base ad 
 titolo="" titolo che viene visualizzato come intestazione dei dati dell'atto<br />
 numero="10" Numero dell'atto da visualizzare<br />
 anno="2018" Anno a cui si riferisce il numero dell'atto<br />
+**Uso:**<br />
+Questo shortcode permette di visualizzare i dati dell'atto individuato dal numero/anno indicato nei parametri
